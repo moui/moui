@@ -72,7 +72,13 @@ My background in systems administration also shapes how I build: deployment, mon
 
 Before moving into software development, I worked in IT support and systems administration at Uruguay’s Ministry of Defence. My studies in Computer Engineering and Business Administration at Universidad de la República complement my work across engineering and project delivery.
 
+**Certifications**
+
+<a href="https://www.credly.com/badges/a145dfc1-eaeb-4d5f-9cc3-69cfb5a3a8b4/public_url"><img src="https://images.credly.com/images/ca35699f-3d57-4f03-a601-b57cb9fb998d/blob" width="64" height="64" alt="Esri: ArcGIS Developer Foundation 2026" title="ArcGIS Developer Foundation 2026" /></a>
 <a href="https://learn.microsoft.com/api/credentials/share/en-us/MauricioBarrera-4176/404C4EFB9C9B3F37?sharingId=D35033A1D1EA731C"><img src="https://learn.microsoft.com/en-us/media/learn/certification/badges/microsoft-certified-fundamentals-badge.svg" width="64" height="64" alt="Microsoft Certified: Azure Fundamentals" /></a>
+
+- [ArcGIS Developer Foundation 2026](https://www.credly.com/badges/a145dfc1-eaeb-4d5f-9cc3-69cfb5a3a8b4/public_url) · Esri · Dec. 2026
+- [Microsoft Certified: Azure Fundamentals](https://learn.microsoft.com/api/credentials/share/en-us/MauricioBarrera-4176/404C4EFB9C9B3F37?sharingId=D35033A1D1EA731C) · Microsoft · Mar. 2024
 
 ## 📬 Get in touch
 
