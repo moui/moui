@@ -89,6 +89,12 @@ Before moving into software development, I worked in IT support and systems admi
 
 Most of my work is client software that isn't public. These are some of the projects I've worked on, described without client names.
 
+- 🤖 **Geospatial AI platform**: tools for connecting AI agents to GIS data and interactive maps through MCP, with conversations in web and Teams channels. **My contribution:** design and development.  
+  *.NET · TypeScript · MCP · ArcGIS Maps SDK for JavaScript · Microsoft Foundry*
+- 🌦️ **Climate data processing and indicators**: a solution for processing weather observations, assessing data quality and generating climate indicators and rasters, with a consultation and validation interface. **My contribution:** data analysis and solution development. The solution is in development.  
+  *Python · DuckDB · Streamlit · Geospatial data*
+- 📍 **Geocoding service integration**: a REST API that integrates an existing SOAP geocoding service with ArcGIS capabilities, including address suggestions and enriched reverse geocoding. **My contribution:** development.  
+  *Python · Flask · SOAP · ArcGIS · OpenAPI · Docker*
 - 🔥 **Wildfire and firefighting operations platform**: an integrated system for a national forestry organization that records smoke and fire events, alerts affected properties, dispatches ground and air resources, and measures response times across the season.  
   *TypeScript · .NET · ArcGIS Enterprise · Azure*
 - ⛽ **Fuel distribution logistics platform**: a full-stack application that combines operational and geospatial data, with map viewers for monitoring routes and vehicles in real time.  
@@ -104,11 +110,27 @@ Most of my work is client software that isn't public. These are some of the proj
 - 🏗️ **Enterprise GIS platform migration**: moving a large ArcGIS Enterprise deployment from 10.9.1 to 11.3, including compatibility assessment, service migration and platform validation.  
   *ArcGIS Enterprise · ArcGIS Server*
 
-## 📌 Selected public projects
+### Cross-project work
 
-### Kimai plugins
+**GIS, application and infrastructure observability:** I implement observability and monitoring with the Grafana stack, using dashboards, logs, metrics and alerts to support operation and troubleshooting across projects.
+
+*Grafana · Prometheus · Loki · Grafana Alloy · OpenTelemetry*
+
+## 📌 Selected personal and open-source projects
+
+### Civic mapping and community reporting
+
+An independent project in development that brings urban geographic data and community reports together on an interactive map, with comments, voting and moderation.
+
+**My contribution:** solution design and development.
+
+*React · TypeScript · MapLibre · Node.js · Fastify · PostgreSQL*
+
+### Kimai implementation and plugins
 
 A suite of open-source plugins for [Kimai](https://www.kimai.org), the self-hosted time-tracking app, built to run time tracking, capacity planning and reporting for a consulting team. They hook into Kimai's own working-time calculation, so absences, locked months, planning and reports all work from the same numbers.
+
+**My contribution:** implementation of Kimai and its plugins for the team's time tracking, planning and reporting.
 
 | Plugin | What it does |
 | --- | --- |
